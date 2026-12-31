@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://farukcesur.appcore.com.tr/">
 <meta property="og:title" content="Faruk Cesur | Süreç ve Otomasyon Uzmanı">
 <meta property="og:description" content="İş süreçlerini analiz ediyor, kendi kendine çalışan sistemlere dönüştürüyorum. Projelerim, deneyimim ve CV’m.">
-<meta property="og:image" content="https://farukcesur.appcore.com.tr/paylasim.png">
+<meta property="og:image" content="https://farukcesur.appcore.com.tr/paylasim.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="tr_TR">
@@ -24,7 +24,7 @@
 </head>
 <body>
 <a class="atla" href="#projeler" data-en="Skip to content">İçeriğe geç</a>
-<header class="ust"><a class="ad" href="#bas">Faruk Cesur</a><nav aria-label="Bölümler" data-en-ad="Sections"><a href="#projeler" data-en="Projects">Projeler</a><a href="#deneyim" data-en="Experience">Deneyim</a><a href="#iletisim" data-en="Contact">İletişim</a></nav><button type="button" id="dil" lang="en">English</button></header>
+<header class="ust"><a class="ad" href="#bas">Faruk Cesur</a><nav aria-label="Bölümler" data-en-ad="Sections"><a href="#projeler" data-en="Projects">Projeler</a><a href="#deneyim" data-en="Experience">Deneyim</a><a href="#iletisim" data-en="Contact">İletişim</a></nav><button type="button" data-paylas data-en="Share">Paylaş</button><button type="button" id="dil" lang="en">English</button></header>
 
 <main id="bas">
 <!-- AÇILIŞ: Önce / Sonra perdesi -->
@@ -112,13 +112,26 @@
 </section>
 
 <section class="iletisim" id="iletisim">
+  <div class="iletisim-yazi">
   <h2 data-en="Which job takes too much of your time?">Hangi iş çok zamanınızı alıyor?</h2>
   <p data-en="Tell me how it is done today, and we can look together at what could run by itself.">Bugün nasıl yapıldığını yazın, hangi kısmının kendiliğinden yürüyebileceğine birlikte bakalım.</p>
   <p class="posta"><a href="mailto:faruk-cesur@hotmail.com">faruk-cesur@hotmail.com</a></p>
-  <p class="dugmeler"><a class="dugme" href="https://www.linkedin.com/in/faruk-cesur/" target="_blank" rel="noopener">LinkedIn</a><a class="dugme" href="https://github.com/faruk-cesur" target="_blank" rel="noopener">GitHub</a><a class="dugme" href="Faruk-Cesur-CV.pdf" download data-cv data-en="Download CV">CV’yi indir</a></p>
+  <p class="dugmeler"><a class="dugme" href="https://www.linkedin.com/in/faruk-cesur/" target="_blank" rel="noopener">LinkedIn</a><a class="dugme" href="https://github.com/faruk-cesur" target="_blank" rel="noopener">GitHub</a><a class="dugme" href="Faruk-Cesur-CV.pdf" download data-cv data-en="Download CV">CV’yi indir</a><button type="button" class="dugme" data-paylas data-en="Share this site">Siteyi paylaş</button></p>
+  </div>
+  <figure class="qr"><img src="qr.svg" alt="farukcesur.appcore.com.tr adresinin QR kodu" data-en-ad="QR code for farukcesur.appcore.com.tr" width="200" height="200"><figcaption data-en="Scan with your phone to open this site.">Telefonla okutun, site açılsın.</figcaption></figure>
   <p class="son"><span>© 2026 Faruk Cesur</span><span data-en="Kadıköy, Istanbul">Kadıköy, İstanbul</span></p>
 </section>
 </main>
+
+<!-- PAYLAŞ: kartvizit, WhatsApp, bağlantı -->
+<dialog id="paylas" aria-labelledby="paylasBaslik">
+  <header><h2 id="paylasBaslik" data-en="Share">Paylaş</h2><button type="button" id="paylasKapat" aria-label="Kapat" data-en-ad="Close"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <img id="kartvizit" src="kartvizit.jpg" alt="Kartvizit: Faruk Cesur, Süreç ve Otomasyon Uzmanı, site adresi, e-posta ve QR kod" data-en-ad="Business card: Faruk Cesur, Process and Automation Specialist, website, e-mail and QR code" width="1200" height="680" loading="lazy">
+  <a class="dugme" id="paylasWa" target="_blank" rel="noopener" data-en="Send on WhatsApp">WhatsApp’ta gönder</a>
+  <button type="button" class="dugme bos" id="paylasKart" data-en="Get the card as an image">Kartviziti resim olarak al</button>
+  <button type="button" class="dugme bos" id="paylasKopya" data-en="Copy the link">Bağlantıyı kopyala</button>
+  <p id="paylasDurum" role="status"></p>
+</dialog>
 <script src="betik.js"></script>
 </body>
 </html>
